@@ -66,6 +66,9 @@ COUNTRY_SHORT_NAMES = {
 LCOH_BINS = [0, 2, 3, 4, 5, np.inf]
 LCOH_LABELS = ["<2", "2–3", "3–4", "4–5", ">5"]
 
+# Hazard and conflict indicator classes used to screen sites
+RISK_COLUMNS = ["bws_label", "drr_label", "rfr_label", "cfr_label", "CON_label", "pga_label"]
+
 EARTH_RADIUS_KM = 6371.0088
 
 

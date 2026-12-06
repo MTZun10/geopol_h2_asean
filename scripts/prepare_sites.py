@@ -10,12 +10,12 @@ import numpy as np
 import pandas as pd
 
 from scripts.common import (
-    BOUNDARIES, LCOH_BINS, LCOH_LABELS, PROCESSED_DIR, RAW_COUNTRY_SHAPES, RAW_SITES, SITES, STUDY_ISO2,
+    BOUNDARIES, LCOH_BINS, LCOH_LABELS, PROCESSED_DIR, RAW_COUNTRY_SHAPES, RAW_SITES, RISK_COLUMNS, SITES,
+    STUDY_ISO2,
 )
 
 LCOH_UPPER_QUANTILE = 0.9999
 
-RISK_COLUMNS = ["bws_label", "drr_label", "rfr_label", "cfr_label", "CON_label", "pga_label"]
 SOURCE_COLUMNS = [
     "country_code", "geometry",
     "solar_lcoh", "wind_lcoh", "solar_lcoh_crp", "wind_lcoh_crp",

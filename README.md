@@ -6,14 +6,20 @@ This repository (`geopol_h2_asean`) contains the code and data used to produce t
 
 ```text
 geopol_h2_asean/
-├── analysis.ipynb              Analysis, figures and statistical outputs
+├── analysis.ipynb              Runs the analysis; produces figures and statistical outputs
 ├── scripts/
 │   ├── common.py               Paths, study-area definitions and shared functions
 │   ├── prepare_sites.py        Site-level hydrogen results and country boundaries
 │   ├── prepare_industry.py     Steel, chemical and cement plants; ports
 │   ├── prepare_demand.py       2050 hydrogen demand; hydrogen-strategy orientation
 │   ├── prepare_trade.py        Bilateral merchandise trade
-│   └── compute_sea_routes.py   Port-to-port maritime distances
+│   ├── compute_sea_routes.py   Port-to-port maritime distances
+│   ├── plotting.py             Figure/table saving and shared plot helpers
+│   ├── lcoh.py                 LCOH maps, distributions, supply curve, hazard screening (Figs 1–4, 7)
+│   ├── supply_demand.py        Supply-demand matching against 2050 demand (Fig 5)
+│   ├── industry.py             Industrial plant dataset summary (Fig 6)
+│   ├── distances.py            Site distances to plants and ports (Fig 8)
+│   └── trade.py                Bilateral trade matrices and ammonia shipping cost (Figs 9–10)
 ├── data/
 │   ├── raw/                    Original third-party datasets (not distributed)
 │   ├── processed/              Prepared inputs to analysis.ipynb
